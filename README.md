@@ -1,16 +1,20 @@
-## Hi there 👋
 
-<!--
-**ritikadurga225/ritikadurga225** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi it's Ritika 👋
 
-Here are some ideas to get you started:
+🎓 BBA Student | Aspiring Data Analyst
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔭 I’m currently working on improving my technical and analytical skills.
+
+🌱 I’m currently learning Excel, SQL, Data Analytics, and Web Designing.
+
+👯 I’m looking to collaborate on beginner-friendly Data Analytics projects.
+
+🤔 I’m looking for help with Data Analytics, SQL, Excel, and real-world projects.
+
+💬 Ask me about Business Administration, Canva, and Creative Designing.
+
+📫 How to reach me: [GitHub](https://github.com/ritikadurga225)
+
+😄 Pronouns: She/Her
+
+⚡ Fun fact: I believe in learning something new every day and growing one step at a time! 🚀
